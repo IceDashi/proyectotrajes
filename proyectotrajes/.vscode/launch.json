@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ProyectotrajesApplication<proyectotrajes>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.trajes3dweb.proyectotrajes.ProyectotrajesApplication",
+            "projectName": "proyectotrajes",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-ProyectotrajesApplication<com.trajes3dweb-proyectotrajes>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.trajes3dweb.proyectotrajes.ProyectotrajesApplication",
+            "projectName": "com.trajes3dweb-proyectotrajes",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
